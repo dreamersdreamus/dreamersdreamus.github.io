@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Miniature City</title>
+<meta name="description" content="Build your own tiny diorama city. Pre-register on Google Play.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Miniature City: Diorama Town">
+<meta property="og:description" content="Build your own tiny diorama city. Pre-register on Google Play.">
+<meta property="og:url" content="https://dreamersdreamus.github.io/miniature-city/">
+<meta property="og:image" content="https://dreamersdreamus.github.io/miniature-city/feature.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f7fb">
+<!-- 임시 링크 페이지 (2026-11-27 — 인스타 프로필 · 스토리 · 릴스 "link in bio"용): 열리면 바로 Google Play로 넘기고,
+     인스타 안 브라우저가 스토어로 못 넘기면 버튼 · 안드로이드 앱 링크 · 외부 브라우저 안내를 보인다.
+     ?src=이름 을 붙이면 Play 설치 출처(utm_source)로 넘긴다 (없으면 link) · ?stay면 안 넘긴다(확인용). -->
+<style>
+  :root { --bg:#f4f7fb; --ink:#332e52; --sub:#6b6880; --btn:#2aa7a0; --btn-ink:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#1b1930; --ink:#ffffff; --sub:#b9b6cc; } }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--bg); color: var(--ink); font: 16px/1.6 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", Roboto, sans-serif;
+         display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px 16px; }
+  main { width: 100%; max-width: 420px; }
+  .logo { width: 62%; max-width: 260px; height: auto; display: block; margin: 0 auto 28px; }
+  .logo-dark { display: none; }
+  @media (prefers-color-scheme: dark) { .logo-light { display: none; } .logo-dark { display: block; } }
+  .status { color: var(--sub); font-size: 15px; margin: 0 0 22px; min-height: 1.6em; }
+  .btn { display: block; width: 100%; padding: 16px 20px; border-radius: 999px; background: var(--btn); color: var(--btn-ink);
+         font-size: 17px; font-weight: 700; text-decoration: none; letter-spacing: .2px; }
+  .btn:active { filter: brightness(.92); }
+  .alt { display: none; margin: 16px 0 0; font-size: 15px; }
+  .alt a { color: var(--btn); font-weight: 600; text-decoration: none; }
+  .hint { visibility: hidden; color: var(--sub); font-size: 13px; margin: 22px 0 0; }
+  .note { color: var(--sub); font-size: 12px; margin: 28px 0 0; opacity: .8; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo logo-light" src="logo.png" alt="Miniature City" width="640" height="328">
+  <img class="logo logo-dark" src="logo-white.png" alt="Miniature City" width="640" height="328">
+  <p class="status" id="status">Opening Google Play…</p>
+  <a class="btn" id="btn" href="https://play.google.com/store/apps/details?id=com.dreamersdreamus.miniaturecity">Pre-register on Google Play</a>
+  <p class="alt" id="alt"><a id="alt-link" href="market://details?id=com.dreamersdreamus.miniaturecity">Open in the Play Store app</a></p>
+  <p class="hint" id="hint">If it doesn't open, tap ⋯ at the top right and choose “Open in external browser”.</p>
+  <p class="note" id="note">Android · Google Play</p>
+</main>
+<script>
+(function () {
+  var ID = "com.dreamersdreamus.miniaturecity";
+  var src = "link";
+  try {
+    var q = new URLSearchParams(location.search).get("src");
+    if (q) src = q.replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 30) || "link";
+  } catch (e) {}
+  var ref = encodeURIComponent("utm_source=" + src + "&utm_medium=link_page");
+  var web = "https://play.google.com/store/apps/details?id=" + ID + "&referrer=" + ref;
+  var market = "market://details?id=" + ID + "&referrer=" + ref;
+  var ko = /^ko/i.test(navigator.language || "");
+  var T = ko ? {
+    status: "Google Play로 이동합니다…",
+    btn: "Google Play에서 사전 등록하기",
+    alt: "Play 스토어 앱으로 열기",
+    hint: "안 열리면 오른쪽 위 ⋯ 메뉴에서 ‘외부 브라우저로 열기’를 눌러 주세요.",
+    note: "안드로이드 · Google Play",
+    title: "미니어처 시티"
+  } : {
+    status: "Opening Google Play…",
+    btn: "Pre-register on Google Play",
+    alt: "Open in the Play Store app",
+    hint: "If it doesn't open, tap ⋯ at the top right and choose “Open in external browser”.",
+    note: "Android · Google Play",
+    title: "Miniature City"
+  };
+  document.documentElement.lang = ko ? "ko" : "en";
+  document.title = T.title;
+  document.getElementById("status").textContent = T.status;
+  document.getElementById("btn").textContent = T.btn;
+  document.getElementById("btn").href = web;
+  document.getElementById("alt-link").textContent = T.alt;
+  document.getElementById("alt-link").href = market;
+  document.getElementById("hint").textContent = T.hint;
+  document.getElementById("note").textContent = T.note;
+  if (/android/i.test(navigator.userAgent || "")) document.getElementById("alt").style.display = "block";
+  // 화면을 먼저 그리고 바로 넘긴다 (스토어가 열리면 이 페이지는 안 보인다). 못 넘어가 그대로면 버튼 · 안내만 남는다
+  var stay = /[?&]stay/.test(location.search);   // (확인용: ?stay면 안 넘긴다)
+  if (!stay) setTimeout(function () { try { location.replace(web); } catch (e) {} }, 60);
+  setTimeout(function () {
+    if (document.visibilityState === "visible") {
+      document.getElementById("status").textContent = ko ? "아래 버튼을 눌러 주세요" : "Tap the button below";
+      document.getElementById("hint").style.visibility = "visible";
+    }
+  }, 1500);
+})();
+</script>
+<noscript><style>.status{display:none}.hint{visibility:visible}</style></noscript>
+</body>
+</html>
