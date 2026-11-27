@@ -16,7 +16,7 @@
 <meta name="theme-color" content="#f4f7fb">
 <!-- 임시 링크 페이지 (2026-11-27 — 인스타 프로필 · 스토리 · 릴스 "link in bio"용): 열리면 바로 Google Play로 넘기고,
      인스타 안 브라우저가 스토어로 못 넘기면 버튼 · 안드로이드 앱 링크 · 외부 브라우저 안내를 보인다.
-     ?src=이름 을 붙이면 Play 설치 출처(utm_source)로 넘긴다 (없으면 link) · ?stay면 안 넘긴다(확인용). -->
+     ?src=이름 을 붙이면 Play 설치 출처(utm_source)로 넘긴다 (없으면 link). -->
 <style>
   :root { --bg:#f4f7fb; --ink:#332e52; --sub:#6b6880; --btn:#2aa7a0; --btn-ink:#fff; }
   @media (prefers-color-scheme: dark) { :root { --bg:#1b1930; --ink:#ffffff; --sub:#b9b6cc; } }
@@ -86,8 +86,7 @@
   document.getElementById("note").textContent = T.note;
   if (/android/i.test(navigator.userAgent || "")) document.getElementById("alt").style.display = "block";
   // 화면을 먼저 그리고 바로 넘긴다 (스토어가 열리면 이 페이지는 안 보인다). 못 넘어가 그대로면 버튼 · 안내만 남는다
-  var stay = /[?&]stay/.test(location.search);   // (확인용: ?stay면 안 넘긴다)
-  if (!stay) setTimeout(function () { try { location.replace(web); } catch (e) {} }, 60);
+  setTimeout(function () { try { location.replace(web); } catch (e) {} }, 60);
   setTimeout(function () {
     if (document.visibilityState === "visible") {
       document.getElementById("status").textContent = ko ? "아래 버튼을 눌러 주세요" : "Tap the button below";
