@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Miniature City · Block</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f4f7fb">
+<!-- 블럭 QR (2026-12-02): 앱이 깔려 있으면 안드로이드가 이 주소를 앱으로 연다(앱 링크 — /.well-known/assetlinks.json).
+     이 페이지는 앱이 없거나 앱 링크 확인이 안 된 폰에서만 뜬다: [앱에서 열기](intent — 앱이 없으면 Play로) · [Google Play].
+     블럭 데이터는 주소의 # 뒤에만 있고 서버로 안 간다 — 이 페이지는 아무것도 보내거나 저장하지 않는다. -->
+<style>
+  :root { --bg:#f4f7fb; --ink:#332e52; --sub:#6b6880; --btn:#2aa7a0; --btn-ink:#fff; --soft:#e7eaf3; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#1b1930; --ink:#ffffff; --sub:#b9b6cc; --soft:#2a2746; } }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--bg); color: var(--ink); font: 16px/1.6 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", Roboto, sans-serif;
+         display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px 16px; }
+  main { width: 100%; max-width: 420px; }
+  .logo { width: 56%; max-width: 230px; height: auto; display: block; margin: 0 auto 24px; }
+  .logo-dark { display: none; }
+  @media (prefers-color-scheme: dark) { .logo-light { display: none; } .logo-dark { display: block; } }
+  h1 { font-size: 22px; margin: 0 0 6px; font-weight: 700; }
+  .name { color: var(--sub); margin: 0 0 26px; font-size: 15px; min-height: 1.6em; }
+  .btn { display: block; width: 100%; padding: 16px 20px; border-radius: 999px; background: var(--btn); color: var(--btn-ink);
+         font-size: 17px; font-weight: 700; text-decoration: none; margin: 0 0 12px; }
+  .btn.alt { background: var(--soft); color: var(--ink); }
+  .note { color: var(--sub); font-size: 12px; margin: 22px 0 0; opacity: .8; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo logo-light" src="../logo.png" alt="Miniature City" width="640" height="328">
+  <img class="logo logo-dark" src="../logo-white.png" alt="Miniature City" width="640" height="328">
+  <h1 id="title">A block from Miniature City</h1>
+  <p class="name" id="hint">Open it in the app to bring this block into your city.</p>
+  <a class="btn" id="open" href="#">Open in the app</a>
+  <a class="btn alt" id="play" href="https://play.google.com/store/apps/details?id=com.dreamersdreamus.miniaturecity">Get it on Google Play</a>
+  <p class="note" id="note">Android · Google Play</p>
+</main>
+<script>
+(function () {
+  var ID = "com.dreamersdreamus.miniaturecity";
+  var code = (location.hash || "").replace(/^#/, "");
+  var ref = encodeURIComponent("utm_source=block_qr&utm_medium=qr");
+  var play = "https://play.google.com/store/apps/details?id=" + ID + "&referrer=" + ref;
+  // 앱에서 열기: 블럭 글자는 ?c= 로 (intent 주소는 # 뒤를 못 실어 나른다) — 앱이 없으면 Play로
+  var intent = "intent://dreamersdreamus.github.io/miniature-city/b/?c=" + encodeURIComponent(code) +
+    "#Intent;scheme=https;package=" + ID + ";S.browser_fallback_url=" + encodeURIComponent(play) + ";end";
+  var ko = /^ko/i.test(navigator.language || "");
+  var T = ko ? { title: "미니어처 시티의 블럭이에요", hint: "앱에서 열면 이 블럭을 내 도시로 가져올 수 있어요.", open: "앱에서 열기", play: "Google Play에서 받기", note: "안드로이드 · Google Play", doc: "미니어처 시티 · 블럭" }
+             : { title: "A block from Miniature City", hint: "Open it in the app to bring this block into your city.", open: "Open in the app", play: "Get it on Google Play", note: "Android · Google Play", doc: "Miniature City · Block" };
+  document.documentElement.lang = ko ? "ko" : "en";
+  document.title = T.doc;
+  document.getElementById("title").textContent = T.title;
+  document.getElementById("hint").textContent = T.hint;
+  var open = document.getElementById("open");
+  open.textContent = T.open;
+  open.href = /android/i.test(navigator.userAgent) && code ? intent : play;
+  if (!code) open.style.display = "none";
+  var p = document.getElementById("play");
+  p.textContent = T.play;
+  p.href = play;
+  document.getElementById("note").textContent = T.note;
+})();
+</script>
+</body>
+</html>

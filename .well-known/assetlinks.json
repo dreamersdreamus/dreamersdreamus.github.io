@@ -1,0 +1,16 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dreamersdreamus.miniaturecity",
+      "sha256_cert_fingerprints": [
+        "71:3A:98:B5:0F:4E:2F:0D:01:32:BB:3B:F5:52:FD:83:B1:EA:AE:CF:5F:9E:2A:1E:B4:D9:C8:43:36:CC:D6:14",
+        "45:EC:EC:76:91:37:FC:D1:8F:AA:61:3C:03:06:20:FC:E4:88:F3:FB:4C:81:DA:C3:BF:A9:CD:53:5B:8D:0E:E1",
+        "78:56:0A:72:F7:45:69:C3:66:2E:43:CB:19:85:9C:43:59:14:DF:E5:7A:85:8E:2C:F4:BB:F3:1F:2D:2F:CB:B5",
+        "CD:C9:3F:AE:90:50:ED:76:7B:97:6C:4F:DE:79:AD:A1:09:E0:84:A5:DB:B0:5A:48:82:89:CC:99:4E:9C:B0:CD",
+        "65:2A:04:40:3A:D2:0E:4B:5B:F2:0F:12:E5:67:CE:89:2D:C5:7F:E1:1A:56:91:01:F5:F1:09:45:F9:EB:32:6F"
+      ]
+    }
+  }
+]
