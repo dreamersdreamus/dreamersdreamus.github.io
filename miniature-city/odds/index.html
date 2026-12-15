@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>확률 정보 · Drop Rates — Miniature City</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #26272b; --muted: #6b6d75; --line: #e4e2dc; --accent: #3f6fb5; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #18191c; --fg: #e8e8ea; --muted: #a0a2aa; --line: #2e3036; --accent: #8fb2ea; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.7 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 32px 0 2px; }
+  p { margin: 6px 0; }
+  .date, .sub, .note { color: var(--muted); font-size: .9rem; }
+  .date { margin: 0 0 24px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+  td { border-top: 1px solid var(--line); padding: 6px 4px; vertical-align: top; }
+  td.pct { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; width: 7em; }
+  nav a, a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#ko">한국어</a> · <a href="#en">English</a> · <a href="../terms/">이용약관 · Terms</a> · <a href="../privacy/">개인정보처리방침 · Privacy</a></nav>
+
+<section id="ko">
+<h1>확률 정보</h1>
+<p class="date">미니어처 시티 · 확률이 바뀐 날 2026. 12. 13. · 이 페이지 2026. 12. 15.</p>
+<p>게임 안에서 보석 · 코인으로 사거나 보상으로 받는 것 가운데, 무엇이 나올지 무작위로 정해지는 상품(확률형 아이템)의 나오는 것과 확률입니다. 게임 안 설정 › 확률 정보 · 상품 구매 확인 창의 숫자와 같습니다.</p>
+<p>시즌 상자와 플랜 보상 상자는 시작한 시즌의 것만 적습니다. 새 시즌이 열리거나 확률이 바뀌면 이 페이지를 고칩니다. 확률을 바꿀 때는 미리 알립니다.</p>
+<p class="note">확률은 반올림한 값이라 합이 100%가 아닐 수 있습니다</p>
+<h2>건물 외형 랜덤권</h2>
+<p class="sub">같은 타입에서 현재와 다른 외형 하나</p>
+<table><tbody>
+<tr><td>주거<br><span class="sub">외형 72가지 중 현재 것을 뺀 71가지</span></td><td class="pct">각 1.41%</td></tr>
+<tr><td>상업<br><span class="sub">외형 72가지 중 현재 것을 뺀 71가지</span></td><td class="pct">각 1.41%</td></tr>
+<tr><td>산업<br><span class="sub">외형 72가지 중 현재 것을 뺀 71가지</span></td><td class="pct">각 1.41%</td></tr>
+<tr><td>관광<br><span class="sub">외형 72가지 중 현재 것을 뺀 71가지</span></td><td class="pct">각 1.41%</td></tr>
+<tr><td>자원<br><span class="sub">외형 72가지 중 현재 것을 뺀 71가지</span></td><td class="pct">각 1.41%</td></tr>
+</tbody></table>
+<h2>스노우 투어리즘 상자</h2>
+<p class="sub">시즌 1 상점 · 일반 플랜 건물 중 하나</p>
+<table><tbody>
+<tr><td>얼음 결정 정류장<br><span class="sub">버스 정거장 · 1×1</span></td><td class="pct">29%</td></tr>
+<tr><td>핫초코 머그 카페<br><span class="sub">상업 1 · Lv3 · 1×1</span></td><td class="pct">25%</td></tr>
+<tr><td>산장 펜션<br><span class="sub">주거 2 · Lv4 · 1×2</span></td><td class="pct">17%</td></tr>
+<tr><td>털실 공방<br><span class="sub">산업 1 · 상업 1 · Lv3 · 1×2</span></td><td class="pct">13%</td></tr>
+<tr><td>눈썰매 언덕<br><span class="sub">관광 2 · 공원 2 · Lv3 · 2×2</span></td><td class="pct">7%</td></tr>
+<tr><td>얼음 호텔<br><span class="sub">관광 4 · Lv4 · 2×2</span></td><td class="pct">6%</td></tr>
+<tr><td>스키 리조트 마을<br><span class="sub">주거 3 · 관광 3 · Lv4 · 2×3</span></td><td class="pct">3%</td></tr>
+</tbody></table>
+<h2>동 상자</h2>
+<p class="sub">상점 전용 건물 Lv1~2 · 1×1 중 하나</p>
+<table><tbody>
+<tr><td>버섯 집<br><span class="sub">주거 1 · Lv1 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>푸드트럭<br><span class="sub">상업 1 · Lv1 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>대장간<br><span class="sub">산업 1 · Lv1 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>나무통 오두막<br><span class="sub">관광 1 · Lv1 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>부표 오두막<br><span class="sub">주거 1 · Lv1 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>예술가의 집<br><span class="sub">주거 1 · Lv1 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>도넛 가게<br><span class="sub">상업 1 · Lv2 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>건전지 축전소<br><span class="sub">자원 1 · Lv2 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>옥상정원 타운하우스<br><span class="sub">주거 1 · Lv2 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>벌집하우스<br><span class="sub">주거 1 · Lv2 · 1×1</span></td><td class="pct">10%</td></tr>
+</tbody></table>
+<h2>은 상자</h2>
+<p class="sub">상점 전용 건물 Lv3~4 · 1×1 중 하나</p>
+<table><tbody>
+<tr><td>찻주전자 집<br><span class="sub">주거 1 · Lv3 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>레코드 가게<br><span class="sub">상업 1 · Lv3 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>오르골 스테이<br><span class="sub">관광 1 · Lv3 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>해바라기 태양광 발전소<br><span class="sub">자원 1 · Lv3 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>군고구마 난로 카페<br><span class="sub">상업 1 · Lv3 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>책 더미 아파트<br><span class="sub">주거 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+<tr><td>아이스크림 타워<br><span class="sub">상업 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+<tr><td>태엽 장난감 공장<br><span class="sub">산업 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+<tr><td>고래 호텔<br><span class="sub">관광 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+<tr><td>수정 에너지 탑<br><span class="sub">자원 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+<tr><td>바람개비 카페<br><span class="sub">상업 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+<tr><td>잠수구 카페<br><span class="sub">상업 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+<tr><td>서핑 보드 가게<br><span class="sub">상업 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+</tbody></table>
+<h2>금 상자</h2>
+<p class="sub">상점 전용 건물 Lv5+ · 1×1 중 하나</p>
+<table><tbody>
+<tr><td>피아노 레지던스<br><span class="sub">주거 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>폭포 타워<br><span class="sub">주거 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>향수병 부티크<br><span class="sub">상업 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>증기 기관 공장<br><span class="sub">산업 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>유리 공방<br><span class="sub">산업 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>피라미드 호텔<br><span class="sub">관광 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>회전 전망 호텔<br><span class="sub">관광 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>수직 농장<br><span class="sub">산업 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>청사초롱 타워<br><span class="sub">상업 1 · Lv6 · 1×1</span></td><td class="pct">7.2%</td></tr>
+<tr><td>우승컵 타워<br><span class="sub">관광 1 · Lv6 · 1×1</span></td><td class="pct">7.2%</td></tr>
+<tr><td>다이아몬드 쇼룸<br><span class="sub">상업 1 · Lv6 · 1×1</span></td><td class="pct">7.2%</td></tr>
+<tr><td>인공위성 공장<br><span class="sub">산업 1 · Lv6 · 1×1</span></td><td class="pct">7.2%</td></tr>
+<tr><td>하늘 에너지 수신소<br><span class="sub">자원 1 · Lv6 · 1×1</span></td><td class="pct">7.2%</td></tr>
+</tbody></table>
+<h2>다이아 상자</h2>
+<p class="sub">상점 전용 건물 Lv3+ · 큰 건물 중 하나</p>
+<table><tbody>
+<tr><td>사과 주스 공방<br><span class="sub">산업 1 · 상업 1 · Lv3 · 1×2</span></td><td class="pct">14%</td></tr>
+<tr><td>사일로 마켓<br><span class="sub">상업 1 · 산업 1 · Lv4 · 1×2</span></td><td class="pct">12%</td></tr>
+<tr><td>얼음 공장<br><span class="sub">산업 1 · 자원 1 · Lv6 · 1×2</span></td><td class="pct">9%</td></tr>
+<tr><td>미래 수소 탱크<br><span class="sub">산업 1 · 자원 1 · Lv6 · 1×2</span></td><td class="pct">9%</td></tr>
+<tr><td>물결 지붕 호텔<br><span class="sub">관광 2 · 항구 1 · Lv4 · 1×3</span></td><td class="pct">8%</td></tr>
+<tr><td>다리 위 상점 거리<br><span class="sub">상업 2 · 항구 1 · Lv4 · 1×3</span></td><td class="pct">8%</td></tr>
+<tr><td>하늘 공원 호텔<br><span class="sub">관광 2 · 공원 1 · Lv5 · 1×3</span></td><td class="pct">8%</td></tr>
+<tr><td>옐로우 스퀘어 하우스<br><span class="sub">주거 4 · Lv4 · 2×2</span></td><td class="pct">7%</td></tr>
+<tr><td>계단 숲 아파트<br><span class="sub">주거 2 · 공원 2 · Lv4 · 2×2</span></td><td class="pct">7%</td></tr>
+<tr><td>너울 호텔<br><span class="sub">관광 4 · Lv5 · 2×2</span></td><td class="pct">6%</td></tr>
+<tr><td>아치 마켓 하우스<br><span class="sub">상업 2 · 주거 2 · Lv5 · 2×2</span></td><td class="pct">6%</td></tr>
+<tr><td>컨테이너 상점가<br><span class="sub">상업 3 · 공원 1 · Lv4 · 2×2</span></td><td class="pct">6%</td></tr>
+</tbody></table>
+<h2>블랙 상자</h2>
+<p class="sub">상점 전용 건물 Lv4+ · 2×3 이상 중 하나</p>
+<table><tbody>
+<tr><td>레일 아케이드 역<br><span class="sub">상업 4 · 기차역 2 · Lv5 · 3×2</span></td><td class="pct">16%</td></tr>
+<tr><td>별빛 융합로<br><span class="sub">자원 6 · Lv4 · 2×3</span></td><td class="pct">16%</td></tr>
+<tr><td>귀금속 광산<br><span class="sub">자원 3 · 산업 3 · Lv4 · 2×3</span></td><td class="pct">16%</td></tr>
+<tr><td>달콤 과자 공장<br><span class="sub">산업 4 · 상업 2 · Lv4 · 2×3</span></td><td class="pct">16%</td></tr>
+<tr><td>숲속 독채 리조트<br><span class="sub">관광 4 · 공원 5 · Lv5 · 3×3</span></td><td class="pct">12%</td></tr>
+<tr><td>스카이브릿지 단지<br><span class="sub">주거 4 · 공원 5 · Lv5 · 3×3</span></td><td class="pct">12%</td></tr>
+<tr><td>무지개 컨테이너 항만<br><span class="sub">산업 4 · 항구 5 · Lv5 · 3×3</span></td><td class="pct">12%</td></tr>
+</tbody></table>
+<h2>동 랜덤 상자</h2>
+<p class="sub">특가 · 마일스톤 오퍼 · 상자에 그려진 타입의 일반 건물 Lv1~2</p>
+<table><tbody>
+<tr><td>Lv1 건물<br><span class="sub">외형은 같은 확률 — 주거 72 · 상업 72 · 산업 72 · 관광 72 · 자원 72가지</span></td><td class="pct">50%</td></tr>
+<tr><td>Lv2 건물<br><span class="sub">외형은 같은 확률 — 주거 72 · 상업 72 · 산업 72 · 관광 72 · 자원 72가지</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>은 랜덤 상자</h2>
+<p class="sub">특가 · 마일스톤 오퍼 · 상자에 그려진 타입의 일반 건물 Lv3~4</p>
+<table><tbody>
+<tr><td>Lv3 건물<br><span class="sub">외형은 같은 확률 — 주거 72 · 상업 72 · 산업 72 · 관광 72 · 자원 72가지</span></td><td class="pct">50%</td></tr>
+<tr><td>Lv4 건물<br><span class="sub">외형은 같은 확률 — 주거 72 · 상업 72 · 산업 72 · 관광 72 · 자원 72가지</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>금 랜덤 상자</h2>
+<p class="sub">특가 · 마일스톤 오퍼 · 상자에 그려진 타입의 일반 건물 Lv5~6</p>
+<table><tbody>
+<tr><td>Lv5 건물<br><span class="sub">외형은 같은 확률 — 주거 72 · 상업 72 · 산업 72 · 관광 72 · 자원 72가지</span></td><td class="pct">50%</td></tr>
+<tr><td>Lv6 건물<br><span class="sub">외형은 같은 확률 — 주거 72 · 상업 72 · 산업 72 · 관광 72 · 자원 72가지</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>스노우 투어리즘 보급 상자</h2>
+<p class="sub">일반 플랜 50단계 · 50단계 뒤 1,000 XP마다 하나</p>
+<table><tbody>
+<tr><td>오프라인 코인 1시간</td><td class="pct">18.7%</td></tr>
+<tr><td>오프라인 코인 6시간</td><td class="pct">6%</td></tr>
+<tr><td>건물 레벨 올리기권 (Lv4~Lv5)</td><td class="pct">5.3%</td></tr>
+<tr><td>건물 외형 랜덤권 ×3</td><td class="pct">13.6%</td></tr>
+<tr><td>건물 외형 확정권</td><td class="pct">3.7%</td></tr>
+<tr><td>보석 3</td><td class="pct">9%</td></tr>
+<tr><td>보석 10</td><td class="pct">3.7%</td></tr>
+<tr><td>얼음 결정 정류장<br><span class="sub">버스 정거장 · 1×1</span></td><td class="pct">11.6%</td></tr>
+<tr><td>핫초코 머그 카페<br><span class="sub">상업 1 · Lv3 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>산장 펜션<br><span class="sub">주거 2 · Lv4 · 1×2</span></td><td class="pct">6.8%</td></tr>
+<tr><td>털실 공방<br><span class="sub">산업 1 · 상업 1 · Lv3 · 1×2</span></td><td class="pct">5.2%</td></tr>
+<tr><td>눈썰매 언덕<br><span class="sub">관광 2 · 공원 2 · Lv3 · 2×2</span></td><td class="pct">2.8%</td></tr>
+<tr><td>얼음 호텔<br><span class="sub">관광 4 · Lv4 · 2×2</span></td><td class="pct">2.4%</td></tr>
+<tr><td>스키 리조트 마을<br><span class="sub">주거 3 · 관광 3 · Lv4 · 2×3</span></td><td class="pct">1.2%</td></tr>
+</tbody></table>
+<h2>상업 금 상자 ×2</h2>
+<p class="sub">마일스톤 6 오퍼 · 상업 일반 건물 Lv5~6 중 하나</p>
+<table><tbody>
+<tr><td>상업 Lv5<br><span class="sub">외형 72가지 중 하나 · 각 0.69%</span></td><td class="pct">50%</td></tr>
+<tr><td>상업 Lv6<br><span class="sub">외형 72가지 중 하나 · 각 0.69%</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>상업 은 상자 ×2</h2>
+<p class="sub">마일스톤 6 오퍼 · 상업 일반 건물 Lv3~4 중 하나</p>
+<table><tbody>
+<tr><td>상업 Lv3<br><span class="sub">외형 72가지 중 하나 · 각 0.69%</span></td><td class="pct">50%</td></tr>
+<tr><td>상업 Lv4<br><span class="sub">외형 72가지 중 하나 · 각 0.69%</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>산업 금 상자 ×2</h2>
+<p class="sub">마일스톤 9 오퍼 · 산업 일반 건물 Lv5~6 중 하나</p>
+<table><tbody>
+<tr><td>산업 Lv5<br><span class="sub">외형 72가지 중 하나 · 각 0.69%</span></td><td class="pct">50%</td></tr>
+<tr><td>산업 Lv6<br><span class="sub">외형 72가지 중 하나 · 각 0.69%</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>산업 은 상자 ×2</h2>
+<p class="sub">마일스톤 9 오퍼 · 산업 일반 건물 Lv3~4 중 하나</p>
+<table><tbody>
+<tr><td>산업 Lv3<br><span class="sub">외형 72가지 중 하나 · 각 0.69%</span></td><td class="pct">50%</td></tr>
+<tr><td>산업 Lv4<br><span class="sub">외형 72가지 중 하나 · 각 0.69%</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>관광 금 상자 ×2</h2>
+<p class="sub">마일스톤 13 오퍼 · 관광 일반 건물 Lv5~6 중 하나</p>
+<table><tbody>
+<tr><td>관광 Lv5<br><span class="sub">외형 72가지 중 하나 · 각 0.69%</span></td><td class="pct">50%</td></tr>
+<tr><td>관광 Lv6<br><span class="sub">외형 72가지 중 하나 · 각 0.69%</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>관광 은 상자 ×2</h2>
+<p class="sub">마일스톤 13 오퍼 · 관광 일반 건물 Lv3~4 중 하나</p>
+<table><tbody>
+<tr><td>관광 Lv3<br><span class="sub">외형 72가지 중 하나 · 각 0.69%</span></td><td class="pct">50%</td></tr>
+<tr><td>관광 Lv4<br><span class="sub">외형 72가지 중 하나 · 각 0.69%</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>블랙 상자</h2>
+<p class="sub">마일스톤 18 오퍼 · 상점 전용 건물 Lv4+ · 2×3 이상 중 하나</p>
+<table><tbody>
+<tr><td>레일 아케이드 역<br><span class="sub">상업 4 · 기차역 2 · Lv5 · 3×2</span></td><td class="pct">16%</td></tr>
+<tr><td>별빛 융합로<br><span class="sub">자원 6 · Lv4 · 2×3</span></td><td class="pct">16%</td></tr>
+<tr><td>귀금속 광산<br><span class="sub">자원 3 · 산업 3 · Lv4 · 2×3</span></td><td class="pct">16%</td></tr>
+<tr><td>달콤 과자 공장<br><span class="sub">산업 4 · 상업 2 · Lv4 · 2×3</span></td><td class="pct">16%</td></tr>
+<tr><td>숲속 독채 리조트<br><span class="sub">관광 4 · 공원 5 · Lv5 · 3×3</span></td><td class="pct">12%</td></tr>
+<tr><td>스카이브릿지 단지<br><span class="sub">주거 4 · 공원 5 · Lv5 · 3×3</span></td><td class="pct">12%</td></tr>
+<tr><td>무지개 컨테이너 항만<br><span class="sub">산업 4 · 항구 5 · Lv5 · 3×3</span></td><td class="pct">12%</td></tr>
+</tbody></table>
+</section>
+<hr>
+<section id="en">
+<h1>Drop Rates</h1>
+<p class="date">Miniature City · Rates last changed 2026. 12. 13. · This page 2026. 12. 15.</p>
+<p>These are the items and drop rates of products whose contents are decided at random (loot boxes and random tickets), whether bought with gems or coins or received as rewards. They match the numbers in the game under Settings › Drop Rates and on each purchase confirmation.</p>
+<p>Season boxes and plan reward boxes are listed only for seasons that have started. This page is updated when a new season opens or a rate changes, and rate changes are announced in advance.</p>
+<p class="note">Odds are rounded, so they may not add up to 100%</p>
+<h2>Random Look Ticket</h2>
+<p class="sub">A different look of the same type</p>
+<table><tbody>
+<tr><td>Residential<br><span class="sub">72 looks minus the current one: 71</span></td><td class="pct">1.41% each</td></tr>
+<tr><td>Commercial<br><span class="sub">72 looks minus the current one: 71</span></td><td class="pct">1.41% each</td></tr>
+<tr><td>Industrial<br><span class="sub">72 looks minus the current one: 71</span></td><td class="pct">1.41% each</td></tr>
+<tr><td>Tourism<br><span class="sub">72 looks minus the current one: 71</span></td><td class="pct">1.41% each</td></tr>
+<tr><td>Resource<br><span class="sub">72 looks minus the current one: 71</span></td><td class="pct">1.41% each</td></tr>
+</tbody></table>
+<h2>Snow Tourism Box</h2>
+<p class="sub">One of the Season 1 Shop · Standard Plan buildings</p>
+<table><tbody>
+<tr><td>Ice Crystal Stop<br><span class="sub">Bus Stop · 1×1</span></td><td class="pct">29%</td></tr>
+<tr><td>Cocoa Mug Café<br><span class="sub">Commercial 1 · Lv3 · 1×1</span></td><td class="pct">25%</td></tr>
+<tr><td>Mountain Lodge<br><span class="sub">Residential 2 · Lv4 · 1×2</span></td><td class="pct">17%</td></tr>
+<tr><td>Yarn Workshop<br><span class="sub">Industrial 1 · Commercial 1 · Lv3 · 1×2</span></td><td class="pct">13%</td></tr>
+<tr><td>Sled Hill<br><span class="sub">Tourism 2 · Park 2 · Lv3 · 2×2</span></td><td class="pct">7%</td></tr>
+<tr><td>Ice Hotel<br><span class="sub">Tourism 4 · Lv4 · 2×2</span></td><td class="pct">6%</td></tr>
+<tr><td>Ski Resort Village<br><span class="sub">Residential 3 · Tourism 3 · Lv4 · 2×3</span></td><td class="pct">3%</td></tr>
+</tbody></table>
+<h2>Bronze Box</h2>
+<p class="sub">One shop-only building (Lv1~2 · 1×1)</p>
+<table><tbody>
+<tr><td>Mushroom House<br><span class="sub">Residential 1 · Lv1 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>Food Truck<br><span class="sub">Commercial 1 · Lv1 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>Smithy<br><span class="sub">Industrial 1 · Lv1 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>Barrel Cabin<br><span class="sub">Tourism 1 · Lv1 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>Buoy Cottage<br><span class="sub">Residential 1 · Lv1 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>Artist's House<br><span class="sub">Residential 1 · Lv1 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>Donut Shop<br><span class="sub">Commercial 1 · Lv2 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>Battery Station<br><span class="sub">Resource 1 · Lv2 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>Rooftop Garden Townhouse<br><span class="sub">Residential 1 · Lv2 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>Honeycomb House<br><span class="sub">Residential 1 · Lv2 · 1×1</span></td><td class="pct">10%</td></tr>
+</tbody></table>
+<h2>Silver Box</h2>
+<p class="sub">One shop-only building (Lv3~4 · 1×1)</p>
+<table><tbody>
+<tr><td>Teapot House<br><span class="sub">Residential 1 · Lv3 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>Record Shop<br><span class="sub">Commercial 1 · Lv3 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>Music Box Stay<br><span class="sub">Tourism 1 · Lv3 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>Sunflower Solar<br><span class="sub">Resource 1 · Lv3 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>Roast Sweet Potato Café<br><span class="sub">Commercial 1 · Lv3 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>Book Stack Homes<br><span class="sub">Residential 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+<tr><td>Ice Cream Tower<br><span class="sub">Commercial 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+<tr><td>Windup Toy Factory<br><span class="sub">Industrial 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+<tr><td>Whale Hotel<br><span class="sub">Tourism 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+<tr><td>Crystal Power Tower<br><span class="sub">Resource 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+<tr><td>Pinwheel Café<br><span class="sub">Commercial 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+<tr><td>Diving Bell Café<br><span class="sub">Commercial 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+<tr><td>Surfboard Shop<br><span class="sub">Commercial 1 · Lv4 · 1×1</span></td><td class="pct">7.5%</td></tr>
+</tbody></table>
+<h2>Gold Box</h2>
+<p class="sub">One shop-only building (Lv5+ · 1×1)</p>
+<table><tbody>
+<tr><td>Piano Residence<br><span class="sub">Residential 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>Waterfall Tower<br><span class="sub">Residential 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>Perfume Boutique<br><span class="sub">Commercial 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>Steam Engine Works<br><span class="sub">Industrial 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>Glass Studio<br><span class="sub">Industrial 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>Pyramid Hotel<br><span class="sub">Tourism 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>Revolving Hotel<br><span class="sub">Tourism 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>Vertical Farm<br><span class="sub">Industrial 1 · Lv5 · 1×1</span></td><td class="pct">8%</td></tr>
+<tr><td>Silk Lantern Tower<br><span class="sub">Commercial 1 · Lv6 · 1×1</span></td><td class="pct">7.2%</td></tr>
+<tr><td>Trophy Tower<br><span class="sub">Tourism 1 · Lv6 · 1×1</span></td><td class="pct">7.2%</td></tr>
+<tr><td>Diamond Showroom<br><span class="sub">Commercial 1 · Lv6 · 1×1</span></td><td class="pct">7.2%</td></tr>
+<tr><td>Satellite Factory<br><span class="sub">Industrial 1 · Lv6 · 1×1</span></td><td class="pct">7.2%</td></tr>
+<tr><td>Sky Energy Receiver<br><span class="sub">Resource 1 · Lv6 · 1×1</span></td><td class="pct">7.2%</td></tr>
+</tbody></table>
+<h2>Diamond Box</h2>
+<p class="sub">One shop-only building (Lv3+ · Large)</p>
+<table><tbody>
+<tr><td>Apple Juice Works<br><span class="sub">Industrial 1 · Commercial 1 · Lv3 · 1×2</span></td><td class="pct">14%</td></tr>
+<tr><td>Silo Market<br><span class="sub">Commercial 1 · Industrial 1 · Lv4 · 1×2</span></td><td class="pct">12%</td></tr>
+<tr><td>Ice Factory<br><span class="sub">Industrial 1 · Resource 1 · Lv6 · 1×2</span></td><td class="pct">9%</td></tr>
+<tr><td>Future Hydrogen Tank<br><span class="sub">Industrial 1 · Resource 1 · Lv6 · 1×2</span></td><td class="pct">9%</td></tr>
+<tr><td>Wave Roof Hotel<br><span class="sub">Tourism 2 · Harbor 1 · Lv4 · 1×3</span></td><td class="pct">8%</td></tr>
+<tr><td>Bridge Shop Street<br><span class="sub">Commercial 2 · Harbor 1 · Lv4 · 1×3</span></td><td class="pct">8%</td></tr>
+<tr><td>Cloud Garden Hotel<br><span class="sub">Tourism 2 · Park 1 · Lv5 · 1×3</span></td><td class="pct">8%</td></tr>
+<tr><td>Yellow Square House<br><span class="sub">Residential 4 · Lv4 · 2×2</span></td><td class="pct">7%</td></tr>
+<tr><td>Forest Terraces<br><span class="sub">Residential 2 · Park 2 · Lv4 · 2×2</span></td><td class="pct">7%</td></tr>
+<tr><td>Billow Hotel<br><span class="sub">Tourism 4 · Lv5 · 2×2</span></td><td class="pct">6%</td></tr>
+<tr><td>Arch Market House<br><span class="sub">Commercial 2 · Residential 2 · Lv5 · 2×2</span></td><td class="pct">6%</td></tr>
+<tr><td>Container Market<br><span class="sub">Commercial 3 · Park 1 · Lv4 · 2×2</span></td><td class="pct">6%</td></tr>
+</tbody></table>
+<h2>Black Box</h2>
+<p class="sub">One shop-only building (Lv4+ · 2×3 or larger)</p>
+<table><tbody>
+<tr><td>Rail Arcade Station<br><span class="sub">Commercial 4 · Station 2 · Lv5 · 3×2</span></td><td class="pct">16%</td></tr>
+<tr><td>Starlight Reactor<br><span class="sub">Resource 6 · Lv4 · 2×3</span></td><td class="pct">16%</td></tr>
+<tr><td>Precious Metal Mine<br><span class="sub">Resource 3 · Industrial 3 · Lv4 · 2×3</span></td><td class="pct">16%</td></tr>
+<tr><td>Sweet Treat Factory<br><span class="sub">Industrial 4 · Commercial 2 · Lv4 · 2×3</span></td><td class="pct">16%</td></tr>
+<tr><td>Forest Villa Resort<br><span class="sub">Tourism 4 · Park 5 · Lv5 · 3×3</span></td><td class="pct">12%</td></tr>
+<tr><td>Skybridge Complex<br><span class="sub">Residential 4 · Park 5 · Lv5 · 3×3</span></td><td class="pct">12%</td></tr>
+<tr><td>Rainbow Port<br><span class="sub">Industrial 4 · Harbor 5 · Lv5 · 3×3</span></td><td class="pct">12%</td></tr>
+</tbody></table>
+<h2>Bronze Random Box</h2>
+<p class="sub">Deals · Milestone Offers · A basic building of the box's type, Lv1~2</p>
+<table><tbody>
+<tr><td>Lv1 Building<br><span class="sub">All looks equally likely — Residential 72 · Commercial 72 · Industrial 72 · Tourism 72 · Resource 72</span></td><td class="pct">50%</td></tr>
+<tr><td>Lv2 Building<br><span class="sub">All looks equally likely — Residential 72 · Commercial 72 · Industrial 72 · Tourism 72 · Resource 72</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>Silver Random Box</h2>
+<p class="sub">Deals · Milestone Offers · A basic building of the box's type, Lv3~4</p>
+<table><tbody>
+<tr><td>Lv3 Building<br><span class="sub">All looks equally likely — Residential 72 · Commercial 72 · Industrial 72 · Tourism 72 · Resource 72</span></td><td class="pct">50%</td></tr>
+<tr><td>Lv4 Building<br><span class="sub">All looks equally likely — Residential 72 · Commercial 72 · Industrial 72 · Tourism 72 · Resource 72</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>Gold Random Box</h2>
+<p class="sub">Deals · Milestone Offers · A basic building of the box's type, Lv5~6</p>
+<table><tbody>
+<tr><td>Lv5 Building<br><span class="sub">All looks equally likely — Residential 72 · Commercial 72 · Industrial 72 · Tourism 72 · Resource 72</span></td><td class="pct">50%</td></tr>
+<tr><td>Lv6 Building<br><span class="sub">All looks equally likely — Residential 72 · Commercial 72 · Industrial 72 · Tourism 72 · Resource 72</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>Snow Tourism Supply Crate</h2>
+<p class="sub">Standard Plan Tier 50 · Then one every 1,000 XP</p>
+<table><tbody>
+<tr><td>Offline Coins 1h</td><td class="pct">18.7%</td></tr>
+<tr><td>Offline Coins 6h</td><td class="pct">6%</td></tr>
+<tr><td>Level-Up Ticket (Lv4~Lv5)</td><td class="pct">5.3%</td></tr>
+<tr><td>Random Look Ticket ×3</td><td class="pct">13.6%</td></tr>
+<tr><td>Pick-a-Look Ticket</td><td class="pct">3.7%</td></tr>
+<tr><td>3 Gems</td><td class="pct">9%</td></tr>
+<tr><td>10 Gems</td><td class="pct">3.7%</td></tr>
+<tr><td>Ice Crystal Stop<br><span class="sub">Bus Stop · 1×1</span></td><td class="pct">11.6%</td></tr>
+<tr><td>Cocoa Mug Café<br><span class="sub">Commercial 1 · Lv3 · 1×1</span></td><td class="pct">10%</td></tr>
+<tr><td>Mountain Lodge<br><span class="sub">Residential 2 · Lv4 · 1×2</span></td><td class="pct">6.8%</td></tr>
+<tr><td>Yarn Workshop<br><span class="sub">Industrial 1 · Commercial 1 · Lv3 · 1×2</span></td><td class="pct">5.2%</td></tr>
+<tr><td>Sled Hill<br><span class="sub">Tourism 2 · Park 2 · Lv3 · 2×2</span></td><td class="pct">2.8%</td></tr>
+<tr><td>Ice Hotel<br><span class="sub">Tourism 4 · Lv4 · 2×2</span></td><td class="pct">2.4%</td></tr>
+<tr><td>Ski Resort Village<br><span class="sub">Residential 3 · Tourism 3 · Lv4 · 2×3</span></td><td class="pct">1.2%</td></tr>
+</tbody></table>
+<h2>Commercial Gold Box ×2</h2>
+<p class="sub">Milestone 6 Offer · One Commercial Standard Building Lv5~6</p>
+<table><tbody>
+<tr><td>Commercial Lv5<br><span class="sub">One of 72 looks · 0.69% each</span></td><td class="pct">50%</td></tr>
+<tr><td>Commercial Lv6<br><span class="sub">One of 72 looks · 0.69% each</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>Commercial Silver Box ×2</h2>
+<p class="sub">Milestone 6 Offer · One Commercial Standard Building Lv3~4</p>
+<table><tbody>
+<tr><td>Commercial Lv3<br><span class="sub">One of 72 looks · 0.69% each</span></td><td class="pct">50%</td></tr>
+<tr><td>Commercial Lv4<br><span class="sub">One of 72 looks · 0.69% each</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>Industrial Gold Box ×2</h2>
+<p class="sub">Milestone 9 Offer · One Industrial Standard Building Lv5~6</p>
+<table><tbody>
+<tr><td>Industrial Lv5<br><span class="sub">One of 72 looks · 0.69% each</span></td><td class="pct">50%</td></tr>
+<tr><td>Industrial Lv6<br><span class="sub">One of 72 looks · 0.69% each</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>Industrial Silver Box ×2</h2>
+<p class="sub">Milestone 9 Offer · One Industrial Standard Building Lv3~4</p>
+<table><tbody>
+<tr><td>Industrial Lv3<br><span class="sub">One of 72 looks · 0.69% each</span></td><td class="pct">50%</td></tr>
+<tr><td>Industrial Lv4<br><span class="sub">One of 72 looks · 0.69% each</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>Tourism Gold Box ×2</h2>
+<p class="sub">Milestone 13 Offer · One Tourism Standard Building Lv5~6</p>
+<table><tbody>
+<tr><td>Tourism Lv5<br><span class="sub">One of 72 looks · 0.69% each</span></td><td class="pct">50%</td></tr>
+<tr><td>Tourism Lv6<br><span class="sub">One of 72 looks · 0.69% each</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>Tourism Silver Box ×2</h2>
+<p class="sub">Milestone 13 Offer · One Tourism Standard Building Lv3~4</p>
+<table><tbody>
+<tr><td>Tourism Lv3<br><span class="sub">One of 72 looks · 0.69% each</span></td><td class="pct">50%</td></tr>
+<tr><td>Tourism Lv4<br><span class="sub">One of 72 looks · 0.69% each</span></td><td class="pct">50%</td></tr>
+</tbody></table>
+<h2>Black Box</h2>
+<p class="sub">Milestone 18 Offer · One shop-only building (Lv4+ · 2×3 or larger)</p>
+<table><tbody>
+<tr><td>Rail Arcade Station<br><span class="sub">Commercial 4 · Station 2 · Lv5 · 3×2</span></td><td class="pct">16%</td></tr>
+<tr><td>Starlight Reactor<br><span class="sub">Resource 6 · Lv4 · 2×3</span></td><td class="pct">16%</td></tr>
+<tr><td>Precious Metal Mine<br><span class="sub">Resource 3 · Industrial 3 · Lv4 · 2×3</span></td><td class="pct">16%</td></tr>
+<tr><td>Sweet Treat Factory<br><span class="sub">Industrial 4 · Commercial 2 · Lv4 · 2×3</span></td><td class="pct">16%</td></tr>
+<tr><td>Forest Villa Resort<br><span class="sub">Tourism 4 · Park 5 · Lv5 · 3×3</span></td><td class="pct">12%</td></tr>
+<tr><td>Skybridge Complex<br><span class="sub">Residential 4 · Park 5 · Lv5 · 3×3</span></td><td class="pct">12%</td></tr>
+<tr><td>Rainbow Port<br><span class="sub">Industrial 4 · Harbor 5 · Lv5 · 3×3</span></td><td class="pct">12%</td></tr>
+</tbody></table>
+</section>
+</main>
+</body>
+</html>
