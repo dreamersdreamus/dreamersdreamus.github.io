@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Miniature City</title>
-<meta name="description" content="Build your own tiny diorama city. Pre-register on Google Play.">
+<meta name="description" content="Build your own tiny diorama city. Now available on Google Play.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Miniature City: Diorama Town">
-<meta property="og:description" content="Build your own tiny diorama city. Pre-register on Google Play.">
+<meta property="og:description" content="Build your own tiny diorama city. Now available on Google Play.">
 <meta property="og:url" content="https://dreamersdreamus.github.io/miniature-city/">
 <meta property="og:image" content="https://dreamersdreamus.github.io/miniature-city/feature.png">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f4f7fb">
-<!-- 임시 링크 페이지 (2026-11-27 — 인스타 프로필 · 스토리 · 릴스 "link in bio"용): 열리면 바로 Google Play로 넘기고,
+<!-- 임시 링크 페이지 (2026-11-27 — 인스타 프로필 · 스토리 · 릴스 "link in bio"용 · 2026-12-18 정식 출시로 버튼 "받기"): 열리면 바로 Google Play로 넘기고,
      인스타 안 브라우저가 스토어로 못 넘기면 버튼 · 안드로이드 앱 링크 · 외부 브라우저 안내를 보인다.
      ?src=이름 을 붙이면 Play 설치 출처(utm_source)로 넘긴다 (없으면 link). -->
 <style>
@@ -43,7 +43,7 @@
   <img class="logo logo-light" src="logo.png" alt="Miniature City" width="640" height="328">
   <img class="logo logo-dark" src="logo-white.png" alt="Miniature City" width="640" height="328">
   <p class="status" id="status">Opening Google Play…</p>
-  <a class="btn" id="btn" href="https://play.google.com/store/apps/details?id=com.dreamersdreamus.miniaturecity">Pre-register on Google Play</a>
+  <a class="btn" id="btn" href="https://play.google.com/store/apps/details?id=com.dreamersdreamus.miniaturecity">Get it on Google Play</a>
   <p class="alt" id="alt"><a id="alt-link" href="market://details?id=com.dreamersdreamus.miniaturecity">Open in the Play Store app</a></p>
   <p class="hint" id="hint">If it doesn't open, tap ⋯ at the top right and choose “Open in external browser”.</p>
   <p class="note" id="note">Android · Google Play</p>
@@ -62,14 +62,14 @@
   var ko = /^ko/i.test(navigator.language || "");
   var T = ko ? {
     status: "Google Play로 이동합니다…",
-    btn: "Google Play에서 사전 등록하기",
+    btn: "Google Play에서 받기",
     alt: "Play 스토어 앱으로 열기",
     hint: "안 열리면 오른쪽 위 ⋯ 메뉴에서 ‘외부 브라우저로 열기’를 눌러 주세요.",
     note: "안드로이드 · Google Play",
     title: "미니어처 시티"
   } : {
     status: "Opening Google Play…",
-    btn: "Pre-register on Google Play",
+    btn: "Get it on Google Play",
     alt: "Open in the Play Store app",
     hint: "If it doesn't open, tap ⋯ at the top right and choose “Open in external browser”.",
     note: "Android · Google Play",
